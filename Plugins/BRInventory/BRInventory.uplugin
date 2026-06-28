@@ -1,0 +1,6 @@
+{
+	"FileVersion": 3, "Version": 1, "VersionName": "1.0",
+	"FriendlyName": "BR Inventory", "Category": "BattleRoyale",
+	"Modules": [{ "Name": "BRInventory", "Type": "Runtime", "LoadingPhase": "Default" }],
+	"Plugins": [{ "Name": "BRCore", "Enabled": true }]
+}

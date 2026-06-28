@@ -1,0 +1,32 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "",
+	"Description": "Production-grade Battle Royale game",
+	"Modules": [
+		{
+			"Name": "BattleRoyale",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"CoreUObject"
+			]
+		}
+	],
+	"Plugins": [
+		{ "Name": "BRCore",       "Enabled": true },
+		{ "Name": "BRGameplay",   "Enabled": true },
+		{ "Name": "BRCharacter",  "Enabled": true },
+		{ "Name": "BRCombat",     "Enabled": true },
+		{ "Name": "BRInventory",  "Enabled": true },
+		{ "Name": "BRVehicles",   "Enabled": true },
+		{ "Name": "BRUI",         "Enabled": true },
+		{ "Name": "BRAudio",      "Enabled": true },
+		{ "Name": "BRNetworking", "Enabled": true },
+		{ "Name": "GameplayAbilities", "Enabled": true },
+		{ "Name": "EnhancedInput",     "Enabled": true },
+		{ "Name": "ChaosVehiclesPlugin", "Enabled": true },
+		{ "Name": "CommonUI",          "Enabled": true }
+	]
+}

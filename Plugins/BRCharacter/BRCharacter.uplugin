@@ -1,0 +1,6 @@
+{
+	"FileVersion": 3, "Version": 1, "VersionName": "1.0",
+	"FriendlyName": "BR Character", "Category": "BattleRoyale",
+	"Modules": [{ "Name": "BRCharacter", "Type": "Runtime", "LoadingPhase": "Default" }],
+	"Plugins": [{ "Name": "BRCore", "Enabled": true }, { "Name": "BRNetworking", "Enabled": true }, { "Name": "GameplayAbilities", "Enabled": true }, { "Name": "EnhancedInput", "Enabled": true }]
+}

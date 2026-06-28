@@ -1,0 +1,6 @@
+{
+	"FileVersion": 3, "Version": 1, "VersionName": "1.0",
+	"FriendlyName": "BR UI", "Category": "BattleRoyale",
+	"Modules": [{ "Name": "BRUI", "Type": "Runtime", "LoadingPhase": "Default" }],
+	"Plugins": [{ "Name": "BRCore", "Enabled": true }, { "Name": "BRCharacter", "Enabled": true }, { "Name": "BRInventory", "Enabled": true }, { "Name": "CommonUI", "Enabled": true }]
+}
